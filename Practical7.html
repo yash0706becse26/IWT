@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Student Portal</title>
+</head>
+<body>
+
+ <!-- Header & Navigation -->
+ <h1>Chitkara Student Portal</h1>
+ <nav>
+  <a href="#dashboard">Dashboard</a> |
+  <a href="#courses">My Courses</a> |
+  <a href="#support">Helpdesk Form</a>
+ </nav>
+ <hr>
+
+ <!-- Notice Alert -->
+ <p><b>Notice:</b> End-semester practical schedule is published.</p>
+ <hr>
+
+ <!-- Section 1: Dashboard -->
+ <div id="dashboard">
+  <h2>Quick Actions</h2>
+  <button type="button" onclick="alert('Attendance: 92%')">View Attendance</button>
+  <button type="button" onclick="alert('No pending dues')">Fee Status</button>
+ </div>
+ <hr>
+
+ <!-- Section 2: Courses -->
+ <div id="courses">
+  <h2>Enrolled Courses</h2>
+  <p>26CSE0106 - Introduction to Web Technologies (Active)</p>
+ </div>
+ <hr>
+
+ <!-- Section 3: Helpdesk Form -->
+ <div id="support">
+  <h2>Student Query Form</h2>
+  <form onsubmit="event.preventDefault();
+  document.getElementById('msg').style.display='block';">
+
+   Query Subject:
+   <input type="text" required placeholder="Lab Timings"><br><br>
+
+   Message:<br>
+   <textarea rows="3" cols="30" required></textarea><br><br>
+
+   <button type="submit">Submit Query</button>
+  </form>
+
+  <!-- Hidden Success Message -->
+  <p id="msg" style="display: none; color: green;">
+   Query submitted successfully! Reference ID: #STU-2026.
+  </p>
+ </div>
+</body>
+</html>
