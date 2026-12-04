@@ -1,21 +1,22 @@
-body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-  line-height: 1.6;
-  max-width: 650px;
-  margin: 40px auto;
-  padding: 0 16px;
-  color: #334155;
-  background-color: #f8fafc;
+/* External CSS demonstrating element, class selectors & typography */
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 1.25rem;
+    color: navy;
 }
-.ext-text {
-  background-color: #fef3c7;
-  border-left: 4px solid #d97706;
-  padding: 12px;
-  margin: 15px 0;
-  font-size: 1.1rem;
-  color: #78350f;
-  border-radius: 0 4px 4px 0;
+
+.external-card {
+    width: 90%;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 16px;
 }
-.ext-text strong {
-  color: #92400e;
+
+.lead-text {
+    font-size: 1.05em;
+    font-weight: 500;
+    line-height: 1.7;
+    text-align: justify;
+    color: #333333;
 }
