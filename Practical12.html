@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>CSS Selectors - Yash</title>
+ <style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #ffffff;
+    color: #000000;
+  }
+  p{
+    color: navy;
+  }
+  .bio {
+    color: green;
+  }
+  #imp-note {
+    color: red;
+    font-weight: bold;
+  }
+  a[target="_blank"] {
+    color: orange;
+    font-weight: bold;
+  }
+  .card > h2 {
+    border-bottom: 2px solid #1e3a8a;
+    padding-bottom: 4px;
+  }
+ </style>
+</head>
+<body>
+ <div class="card">
+  <h2>Student: Yash (2610990706)</h2>
+  <p>Normal paragraph with element selector (navy).</p>
+  <p class="bio">Class selector overriding tag selector (green).</p>
+  <p class="bio" id="imp-note">ID selector overriding both tag and class (red).</p>
+
+  <a href="https://github.com/yash0706" target="_blank">My GitHub Account (yash0706)</a>
+ </div>
+</body>
+</html>
